@@ -22,6 +22,8 @@ description: Use when the user wants to search academic papers, find literature,
 
 ## 命令速查
 
+下面的 Google Scholar、知网和 Web of Science 示例会将结果保存到同一个工作区。只查看搜索结果时，可以省略 `--workspace` 和对应路径。
+
 ```bash
 # 英文多源并行搜索（默认 7 个源）
 scholar-cli search-en --query "关键词" --limit 10
@@ -30,13 +32,13 @@ scholar-cli search-en --query "关键词" --limit 10
 scholar-cli search-en --query "关键词" --sources openalex,semantic,arxiv,dblp
 
 # Google Scholar（需要 WebBridge + 浏览器）
-scholar-cli search-google --query "关键词" --limit 10 [--workspace ~/research/my-survey]
+scholar-cli search-google --query "关键词" --limit 10 --workspace ~/research/my-survey
 
 # 知网搜索（需要 WebBridge + 知网登录）
-scholar-cli search-cnki --query "关键词" --limit 20 [--workspace ~/research/my-survey]
+scholar-cli search-cnki --query "关键词" --limit 20 --workspace ~/research/my-survey
 
 # Web of Science（需要 WebBridge + 机构登录）
-scholar-cli search-wos --query "关键词" --limit 10 [--workspace ~/research/my-survey]
+scholar-cli search-wos --query "关键词" --limit 10 --workspace ~/research/my-survey
 
 # 按 DOI 查论文详情
 scholar-cli detail --doi "10.1145/3442188.3445922"
